@@ -1,0 +1,66 @@
+a{
+    text-decoration: none;
+    color: white;
+    
+}
+header{
+    display: flex;
+  
+    align-items: center;
+    justify-content: space-between;
+    background-color: #367588;
+    
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 5px;
+}
+#header_Name{
+    font-size: 30px;
+    color: white;
+    
+
+}
+#header_tag{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 30px;
+    font-size: 22px;
+    
+
+}
+#parent-skill{
+     box-shadow: 0px 0px 5px;
+     padding: 30px;
+     background-color: rgb(7, 2, 24);
+    
+   
+
+}
+#skill{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    /* column-gap: 30PX; */
+
+}
+#skill_table{
+    height: 150px;
+    width: 200px;
+    border-radius: 10PX;
+    padding: 5PX;
+    box-shadow: 0px 0px 5px;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: white;
+    padding: 10px;
+    background-color: #367588;
+   
+}
+#skill_table:hover{
+    border-radius: 50%;
+    transition: 0.6s ease-in-out;
+    border: 5px solid greenyellow;
+}
